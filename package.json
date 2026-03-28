@@ -1,0 +1,12 @@
+{
+  "name": "md-reader-website",
+  "version": "1.0.0",
+  "description": "MD Reader 官网",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build required'"
+  },
+  "keywords": ["markdown", "reader", "mermaid"],
+  "author": "咕咚",
+  "license": "MIT"
+}
